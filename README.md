@@ -220,6 +220,22 @@ npm run dev:grpc:cli
 
 ---
 
+## Multica Runtime
+
+Run OpenClaude as a [Multica](https://github.com/jasperlaroza-dev/multica) runtime.
+The script registers a runtime, heartbeats, polls for tasks, and executes each
+one by spawning `openclaude -p` and reporting the result back.
+
+```bash
+export MULTICA_BASE_URL=https://multica.example.com
+export MULTICA_API_KEY=mul_xxxxxxxxxxxxxxxxxxxxxxxxxxxx
+export MULTICA_WORKSPACE_ID=00000000-0000-0000-0000-000000000000
+bun run multica
+```
+
+See `.env.example` for the full set of supported variables (custom runtime
+name, poll intervals, working directory, and extra `openclaude` args).
+
 ## Source Build And Local Development
 
 ```bash
